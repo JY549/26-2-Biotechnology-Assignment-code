@@ -13,7 +13,7 @@ pip install numpy matplotlib
 python greenhouse.py
 ```
 
-실행하면 보고서에 나온 수치들이 출력되고 그림 1–3(fig1.png, fig2.png, fig3.png)이 저장됩니다.
+실행 시 보고서 계산 값과 그림 1, 2, 3(fig1.png, fig2.png, fig3.png)이 출력됩니다.
 
 ## 내용
 
